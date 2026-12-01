@@ -3230,253 +3230,269 @@
         }
       ],
       "zugaenge": 14
+    },
+    {
+      "bericht": "bestandsbericht_2026-12-01.html",
+      "bericht_sha256": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
+      "datei": "abschluss_2026-12-01.parquet",
+      "in_kraft": 2546,
+      "leistungen": 24,
+      "sha256": "d13cf0ea23e991a17ba07835d73cae2c4e0deef8967a1a2b9e5ded8131b27dd4",
+      "stichtag": "2026-12-01",
+      "teilbestaende": [
+        {
+          "bericht": "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html",
+          "bericht_sha256": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
+          "fall": "baldrian-klv-tg2015-fall3"
+        }
+      ],
+      "zugaenge": 68
     }
   ],
   "abschluss_kennzahlen": {
     "aktuell": {
-      "datei": "abschluesse/abschluss_2026-11-01.parquet",
+      "datei": "abschluesse/abschluss_2026-12-01.parquet",
       "dk_konvention": "monatsgenau",
       "gesamt": {
-        "deckungskapital": 82263012.56,
-        "jahresbeitrag": 8155236.78,
-        "vertraege": 2553
+        "deckungskapital": 81899973.89,
+        "jahresbeitrag": 8120806.81,
+        "vertraege": 2546
       },
       "je_produkt": {
         "bu": {
-          "deckungskapital": 3147834.72,
-          "jahresbeitrag": 468692.69,
-          "vertraege": 660
+          "deckungskapital": 3070612.68,
+          "jahresbeitrag": 468687.19,
+          "vertraege": 658
         },
         "klv": {
-          "deckungskapital": 79115177.83,
-          "jahresbeitrag": 7686544.1,
-          "vertraege": 1893
+          "deckungskapital": 78829361.21,
+          "jahresbeitrag": 7652119.62,
+          "vertraege": 1888
         }
       },
-      "stichtag": "2026-11-01"
+      "stichtag": "2026-12-01"
     }
   },
   "anker": {
     "art": "auslieferung",
     "datei": "/anker/anker.jsonl",
-    "sha256": "77fd9b930b67908288ddd5da34977d1f49ad5bcf427e3cc868742600c18bf466",
-    "stand": "2026-11-30",
+    "sha256": "ebdb96d3b35460bb545a1bda607ed0a7e33e0ee0e3771b5718c47104f7cb4096",
+    "stand": "2026-12-01",
     "zeichnung": {
       "rolle": "betrieb/tageslauf",
       "schluessel_sha256": "4ca4acd1f467a64b1902f6801fea67d98597f6312e9a92a501e0ea140bc46c0e",
       "schluesselklasse": "betrieb",
-      "signatur": "652acc1898df080587d4dde9f8e50e053de9163a9c3d5966a275ef18ad36da4c",
+      "signatur": "f0bc7135be5829dc018a526627376b3bdc32e6fcac34f3a06092b1741876ad30",
       "verfahren": "hmac-sha256-v2"
     }
   },
   "bestand": {
-    "in_force": 2548,
+    "in_force": 2546,
     "je_produkt": {
-      "bu": 660,
+      "bu": 658,
       "klv": 1888
     },
-    "policiert_beginn_folgt": 10,
-    "uebernommen_in_force": 805
+    "policiert_beginn_folgt": 0,
+    "uebernommen_in_force": 804
   },
   "buchungen": {
-    "gesamt": 24006,
+    "gesamt": 24080,
     "je_ereignis": {
-      "ABL": 711,
-      "ERH": 6965,
+      "ABL": 721,
+      "ERH": 6993,
       "INV": 50,
-      "PEX": 394,
-      "REA": 4,
-      "RED": 180,
-      "STO": 774,
-      "TKU": 131,
+      "PEX": 396,
+      "REA": 5,
+      "RED": 181,
+      "STO": 776,
+      "TKU": 132,
       "TOD": 148,
       "ZUG": 4191
     },
     "letzte": [
       {
-        "betrag": 81000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-27",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105133101,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 6894.962218741716,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-27",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105133101,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 58000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-23",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105132701,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 2846.00366700212,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-23",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105132701,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 57000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-19",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105132301,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 2088.543384473184,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-19",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105132301,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 39000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-13",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131701,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 1506.7929047044693,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-13",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131701,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 101000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-12",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131601,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 5579.204645859689,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-12",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131601,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 13300.0,
+        "betrag": 6400.0,
         "betrag_art": "BU_Jahresrente",
-        "buchungsdatum": "2026-11-10",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 135131401,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 1254.6930677295995,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-10",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 135131401,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 75000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-09",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131301,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 5068.589028439496,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-09",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105131301,
-        "wirkungstag": "2026-12-01"
-      },
-      {
-        "betrag": 77560.875,
-        "betrag_art": "Todesfallleistung",
-        "buchungsdatum": "2026-11-09",
-        "ereignis": "TOD",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "REA",
         "herkunft": "fortschreibung",
-        "police_id": 65129701,
-        "wirkungstag": "2026-11-01"
+        "police_id": 116232801,
+        "wirkungstag": "2026-12-01"
       },
       {
-        "betrag": 78797.63,
-        "betrag_art": "Todesfallleistung",
-        "buchungsdatum": "2026-11-06",
-        "ereignis": "TOD",
+        "betrag": 0.0,
+        "betrag_art": "BU_Jahresrente",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ABL",
         "herkunft": "fortschreibung",
-        "police_id": 753,
-        "wirkungstag": "2026-10-01"
-      },
-      {
-        "betrag": 133000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-04",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105130801,
+        "police_id": 116132901,
         "wirkungstag": "2026-12-01"
       },
       {
-        "betrag": 5789.6831446637625,
+        "betrag": 0.0,
+        "betrag_art": "BU_Jahresrente",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ABL",
+        "herkunft": "fortschreibung",
+        "police_id": 115633401,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 0.0,
+        "betrag_art": "BU_Jahresrente",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ABL",
+        "herkunft": "fortschreibung",
+        "police_id": 115132501,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 2650.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105033101,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 123.05620592945908,
         "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-04",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105130801,
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105033101,
         "wirkungstag": "2026-12-01"
       },
       {
-        "betrag": 44000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-11-03",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105130701,
+        "betrag": 2050.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105032801,
         "wirkungstag": "2026-12-01"
       },
       {
-        "betrag": 2178.5197110529507,
+        "betrag": 132.49700177386964,
         "betrag_art": "BJB",
-        "buchungsdatum": "2026-11-03",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105130701,
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105032801,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 2750.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105031601,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 197.50769888955037,
+        "betrag_art": "BJB",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 105031601,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 6538.976280995424,
+        "betrag_art": "VS_bfr",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "PEX",
+        "herkunft": "fortschreibung",
+        "police_id": 105031401,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 47775.0,
+        "betrag_art": "VS_teilkuendigung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "TKU",
+        "herkunft": "fortschreibung",
+        "police_id": 95032201,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 6223.622137173154,
+        "betrag_art": "RKW_teilkuendigung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "TKU",
+        "herkunft": "fortschreibung",
+        "police_id": 95032201,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 2450.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 95031801,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 134.3399361242683,
+        "betrag_art": "BJB",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 95031801,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 2572.5,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 95031301,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 344.578363594713,
+        "betrag_art": "BJB",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 95031301,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 3255.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 85333201,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 542.6488226105496,
+        "betrag_art": "BJB",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 85333201,
+        "wirkungstag": "2026-12-01"
+      },
+      {
+        "betrag": 6615.0,
+        "betrag_art": "VS_erhoehung",
+        "buchungsdatum": "2026-12-01",
+        "ereignis": "ERH",
+        "herkunft": "fortschreibung",
+        "police_id": 85331601,
         "wirkungstag": "2026-12-01"
       }
     ]
   },
   "dateien": {
-    "abschluesse/abschluss_2025-12-01.parquet": "f97f104917efffd7da90e8f412ebd322fa1296492ab40fe4fd754d001fb509fc",
     "abschluesse/abschluss_2026-01-01.parquet": "026545ce0373bf1c9b0a3281c85fe3506ed636b4aa44bf6b9736ea22d0bd571a",
     "abschluesse/abschluss_2026-02-01.parquet": "1613400ee770d7b613e3b7cb377f84c78a63ccd29ee93437e54e895024bee4be",
     "abschluesse/abschluss_2026-03-01.parquet": "b3e366fa2e1ab82d07017e1aa7b11ff379e7c22ec243539f4680e67d127b1910",
@@ -3488,8 +3504,7 @@
     "abschluesse/abschluss_2026-09-01.parquet": "1b3503c262161d9168fd937bda64604f534983483762705af3e252e96fe7ed0b",
     "abschluesse/abschluss_2026-10-01.parquet": "f9194b3ebd069634aa3aceabe9fc27e2f5fb7a1edb50604bbe638735fddc3db4",
     "abschluesse/abschluss_2026-11-01.parquet": "b1b36b4023945f594e089fd47bb846f5d9c23ef2b69543e11a13eb47ab50ebdd",
-    "bestandsbericht_2025-12-01.html": "29d69c47ba81dd701f97f35a67ea61b5ed5477b19a7ccf8d44237a8e385e78a0",
-    "bestandsbericht_2025-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "74963f1fb1cc3d4732f7e0db8cab68b3784e2e278d8fdf81eb25439e581caa7c",
+    "abschluesse/abschluss_2026-12-01.parquet": "d13cf0ea23e991a17ba07835d73cae2c4e0deef8967a1a2b9e5ded8131b27dd4",
     "bestandsbericht_2026-01-01.html": "14aa5c42cbe01a398a3b37bb0bc54245218f88787e375a5513c070d5c701737b",
     "bestandsbericht_2026-01-01_teilbestand-baldrian-klv-tg2015-fall3.html": "4f05f7edd6569b6c5b732de0646009e1a3418f28e0480bda27cd256cb8eb7fc7",
     "bestandsbericht_2026-02-01.html": "9efd41b28c1c67f6d8d9b53e8c5e3b920bee2c0e202cd6c9f12eff0e1868fc2e",
@@ -3512,11 +3527,13 @@
     "bestandsbericht_2026-10-01_teilbestand-baldrian-klv-tg2015-fall3.html": "3f5ad322073cad79612c6aac5ca8aa25945018e63cba77987e6063c70f467b3d",
     "bestandsbericht_2026-11-01.html": "8e8306388c899949ed443f5988156d4a460c084ad196b0d56f437b9ed002fd63",
     "bestandsbericht_2026-11-01_teilbestand-baldrian-klv-tg2015-fall3.html": "ba4e67decc29542f76935a62b8e12fbc9b26fea6c18269b1619d358d1345ca40",
-    "index.html": "5d3a4774298674b0d640934573911cab20382ab4cfe0987b62b1bcda6442a1a4",
+    "bestandsbericht_2026-12-01.html": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
+    "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
+    "index.html": "5cb44d0979c11731e31f0cdd31ba1a50869f7e53613706992f3855a702811681",
     "jahresbericht_2025.html": "4153d182b6f9b4432fb9f7a9a0b0783c9ad58541bc5c24f0a96484e04ac41e3b",
-    "laufmanifest.json": "6e1cd8123920e9e3f3e22ce2db58efe62509e3a8292e6048cbf69c9874479a29",
-    "protokoll.jsonl": "16bd2dfb3c70399dea79815c44c141744fee0323b597b5b65c7a1680920e5cab",
-    "tagesjournal.parquet": "34e630efc71bc4f6e1afcb0ffa588f95255514a583e6342da3b962a5a6ac9a37"
+    "laufmanifest.json": "ad054555e4a4fa48cafc5dc4c9e9a9e53f028c30a642e04986354d788c1322ca",
+    "protokoll.jsonl": "49bb95ecc75041062b22271dbbc17d47cbd7314f7757439750b7a2b8520f0a8e",
+    "tagesjournal.parquet": "57119d2e0bc562cb1cc0e2a01991f5c4459607f49e4195eac81cc8cd9f48ebae"
   },
   "gefuehrt_seit": "1994-07-01",
   "geschaeftsentwicklung": {
@@ -3526,47 +3543,62 @@
     "je_zeitraum": {
       "aktueller_monat": {
         "ABL": {
-          "anzahl": 4,
+          "anzahl": 10,
           "betraege": {
-            "Ablaufleistung": 234991.44,
+            "Ablaufleistung": 646529.63,
             "BU_Jahresrente": 0.0
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "Ablaufleistung": 234991.44,
+              "Ablaufleistung": 646529.63,
               "BU_Jahresrente": 0.0
             }
           },
           "je_herkunft": {
-            "fortschreibung": 4
+            "fortschreibung": 10
           },
-          "zeilen": 4
+          "zeilen": 10
         },
         "ERH": {
-          "anzahl": 30,
+          "anzahl": 28,
           "betraege": {
-            "BJB": 26730.93,
-            "VS_erhoehung": 110591.73
+            "BJB": 15946.58,
+            "VS_erhoehung": 106300.63
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "BJB": 26730.93,
-              "VS_erhoehung": 110591.73
+              "BJB": 15946.58,
+              "VS_erhoehung": 106300.63
             }
           },
           "je_herkunft": {
-            "fortschreibung": 30
+            "fortschreibung": 28
           },
-          "zeilen": 60
+          "zeilen": 56
         },
         "PEX": {
-          "anzahl": 1,
+          "anzahl": 2,
           "betraege": {
-            "VS_bfr": 18076.62
+            "VS_bfr": 182057.23
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "VS_bfr": 18076.62
+              "VS_bfr": 182057.23
+            }
+          },
+          "je_herkunft": {
+            "fortschreibung": 2
+          },
+          "zeilen": 2
+        },
+        "REA": {
+          "anzahl": 1,
+          "betraege": {
+            "BU_Jahresrente": 6400.0
+          },
+          "betraege_je_herkunft": {
+            "fortschreibung": {
+              "BU_Jahresrente": 6400.0
             }
           },
           "je_herkunft": {
@@ -3575,62 +3607,28 @@
           "zeilen": 1
         },
         "RED": {
-          "anzahl": 2,
-          "betraege": {
-            "VS_herabsetzung": 119978.49
-          },
-          "betraege_je_herkunft": {
-            "fortschreibung": {
-              "VS_herabsetzung": 119978.49
-            }
-          },
-          "je_herkunft": {
-            "fortschreibung": 2
-          },
-          "zeilen": 2
-        },
-        "STO": {
-          "anzahl": 3,
-          "betraege": {
-            "RKW": 139410.31
-          },
-          "betraege_je_herkunft": {
-            "fortschreibung": {
-              "RKW": 139410.31
-            }
-          },
-          "je_herkunft": {
-            "fortschreibung": 3
-          },
-          "zeilen": 3
-        },
-        "TKU": {
           "anzahl": 1,
           "betraege": {
-            "RKW_teilkuendigung": 1789.98,
-            "VS_teilkuendigung": 4841.66,
-            "dDK_absorption": 0.0
+            "VS_herabsetzung": 47659.06
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "RKW_teilkuendigung": 1789.98,
-              "VS_teilkuendigung": 4841.66,
-              "dDK_absorption": 0.0
+              "VS_herabsetzung": 47659.06
             }
           },
           "je_herkunft": {
             "fortschreibung": 1
           },
-          "zeilen": 3
+          "zeilen": 1
         },
-        "TOD": {
+        "STO": {
           "anzahl": 2,
           "betraege": {
-            "Todesfallleistung": 156358.51
+            "RKW": 84553.23
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "Todesfallleistung": 156358.51
+              "RKW": 84553.23
             }
           },
           "je_herkunft": {
@@ -3638,60 +3636,58 @@
           },
           "zeilen": 2
         },
-        "ZUG": {
-          "anzahl": 10,
+        "TKU": {
+          "anzahl": 1,
           "betraege": {
-            "BJB": 38535.59,
-            "BU_Jahresrente": 13300.0,
-            "VS": 672000.0
+            "RKW_teilkuendigung": 6223.62,
+            "VS_teilkuendigung": 47775.0
           },
           "betraege_je_herkunft": {
-            "neugeschaeft": {
-              "BJB": 38535.59,
-              "BU_Jahresrente": 13300.0,
-              "VS": 672000.0
+            "fortschreibung": {
+              "RKW_teilkuendigung": 6223.62,
+              "VS_teilkuendigung": 47775.0
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 10
+            "fortschreibung": 1
           },
-          "zeilen": 20
+          "zeilen": 2
         }
       },
       "aktuelles_jahr": {
         "ABL": {
-          "anzahl": 56,
+          "anzahl": 66,
           "betraege": {
-            "Ablaufleistung": 3352800.39,
+            "Ablaufleistung": 3999330.02,
             "BU_Jahresrente": 66700.0
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "Ablaufleistung": 3352800.39,
+              "Ablaufleistung": 3999330.02,
               "BU_Jahresrente": 66700.0
             }
           },
           "je_herkunft": {
-            "fortschreibung": 56
+            "fortschreibung": 66
           },
-          "zeilen": 56
+          "zeilen": 66
         },
         "ERH": {
-          "anzahl": 329,
+          "anzahl": 357,
           "betraege": {
-            "BJB": 342907.92,
-            "VS_erhoehung": 1423781.44
+            "BJB": 358854.5,
+            "VS_erhoehung": 1530082.07
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "BJB": 342907.92,
-              "VS_erhoehung": 1423781.44
+              "BJB": 358854.5,
+              "VS_erhoehung": 1530082.07
             }
           },
           "je_herkunft": {
-            "fortschreibung": 329
+            "fortschreibung": 357
           },
-          "zeilen": 658
+          "zeilen": 714
         },
         "INV": {
           "anzahl": 1,
@@ -3709,70 +3705,85 @@
           "zeilen": 1
         },
         "PEX": {
-          "anzahl": 169,
+          "anzahl": 171,
           "betraege": {
             "VS": 3646717.95,
-            "VS_bfr": 458813.32
+            "VS_bfr": 640870.55
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
               "VS": 3646717.95,
-              "VS_bfr": 458813.32
+              "VS_bfr": 640870.55
             }
           },
           "je_herkunft": {
-            "fortschreibung": 169
+            "fortschreibung": 171
           },
-          "zeilen": 169
+          "zeilen": 171
+        },
+        "REA": {
+          "anzahl": 1,
+          "betraege": {
+            "BU_Jahresrente": 6400.0
+          },
+          "betraege_je_herkunft": {
+            "fortschreibung": {
+              "BU_Jahresrente": 6400.0
+            }
+          },
+          "je_herkunft": {
+            "fortschreibung": 1
+          },
+          "zeilen": 1
         },
         "RED": {
-          "anzahl": 10,
+          "anzahl": 11,
           "betraege": {
-            "VS_herabsetzung": 605466.61
+            "VS_herabsetzung": 653125.67
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "VS_herabsetzung": 605466.61
+              "VS_herabsetzung": 653125.67
             }
           },
           "je_herkunft": {
-            "fortschreibung": 10
+            "fortschreibung": 11
           },
-          "zeilen": 10
+          "zeilen": 11
         },
         "STO": {
-          "anzahl": 47,
+          "anzahl": 49,
           "betraege": {
-            "RKW": 2165004.43
+            "RKW": 2249557.66
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "RKW": 2165004.43
+              "RKW": 2249557.66
             }
           },
           "je_herkunft": {
-            "fortschreibung": 47
+            "fortschreibung": 49
           },
-          "zeilen": 47
+          "zeilen": 49
         },
         "TKU": {
-          "anzahl": 8,
+          "anzahl": 9,
           "betraege": {
-            "RKW_teilkuendigung": 72203.89,
-            "VS_teilkuendigung": 426903.79,
+            "RKW_teilkuendigung": 78427.51,
+            "VS_teilkuendigung": 474678.79,
             "dDK_absorption": -0.0
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "RKW_teilkuendigung": 72203.89,
-              "VS_teilkuendigung": 426903.79,
+              "RKW_teilkuendigung": 78427.51,
+              "VS_teilkuendigung": 474678.79,
               "dDK_absorption": -0.0
             }
           },
           "je_herkunft": {
-            "fortschreibung": 8
+            "fortschreibung": 9
           },
-          "zeilen": 21
+          "zeilen": 23
         },
         "TOD": {
           "anzahl": 14,
@@ -3966,38 +3977,38 @@
       },
       "vorjahr_bis_heute": {
         "ABL": {
-          "anzahl": 53,
+          "anzahl": 61,
           "betraege": {
-            "Ablaufleistung": 3032435.61,
+            "Ablaufleistung": 3462182.48,
             "BU_Jahresrente": 43900.0
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "Ablaufleistung": 3032435.61,
+              "Ablaufleistung": 3462182.48,
               "BU_Jahresrente": 43900.0
             }
           },
           "je_herkunft": {
-            "fortschreibung": 53
+            "fortschreibung": 61
           },
-          "zeilen": 53
+          "zeilen": 61
         },
         "ERH": {
-          "anzahl": 174,
+          "anzahl": 184,
           "betraege": {
-            "BJB": 172310.64,
-            "VS_erhoehung": 820107.2
+            "BJB": 187861.7,
+            "VS_erhoehung": 867453.28
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "BJB": 172310.64,
-              "VS_erhoehung": 820107.2
+              "BJB": 187861.7,
+              "VS_erhoehung": 867453.28
             }
           },
           "je_herkunft": {
-            "fortschreibung": 174
+            "fortschreibung": 184
           },
-          "zeilen": 348
+          "zeilen": 368
         },
         "INV": {
           "anzahl": 5,
@@ -4045,19 +4056,19 @@
           "zeilen": 5
         },
         "STO": {
-          "anzahl": 26,
+          "anzahl": 29,
           "betraege": {
-            "RKW": 1374168.74
+            "RKW": 1714963.2
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "RKW": 1374168.74
+              "RKW": 1714963.2
             }
           },
           "je_herkunft": {
-            "fortschreibung": 26
+            "fortschreibung": 29
           },
-          "zeilen": 26
+          "zeilen": 29
         },
         "TKU": {
           "anzahl": 1,
@@ -4094,35 +4105,35 @@
           "zeilen": 10
         },
         "ZUG": {
-          "anzahl": 134,
+          "anzahl": 135,
           "betraege": {
-            "BJB": 630988.91,
+            "BJB": 634435.25,
             "BU_Jahresrente": 284200.0,
-            "VS": 9773000.0
+            "VS": 9841000.0
           },
           "betraege_je_herkunft": {
             "neugeschaeft": {
-              "BJB": 630988.91,
+              "BJB": 634435.25,
               "BU_Jahresrente": 284200.0,
-              "VS": 9773000.0
+              "VS": 9841000.0
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 134
+            "neugeschaeft": 135
           },
-          "zeilen": 268
+          "zeilen": 270
         }
       }
     },
     "zeitraeume": {
       "aktueller_monat": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-11-30",
-        "von": "2026-11-01"
+        "bis": "2026-12-01",
+        "von": "2026-12-01"
       },
       "aktuelles_jahr": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-11-30",
+        "bis": "2026-12-01",
         "von": "2026-01-01"
       },
       "letztes_jahr": {
@@ -4132,7 +4143,7 @@
       },
       "vorjahr_bis_heute": {
         "ausserhalb_betrieb": false,
-        "bis": "2025-11-30",
+        "bis": "2025-12-01",
         "von": "2025-01-01"
       }
     }
@@ -4151,12 +4162,12 @@
     "image_revision": "5880336de5587dcd325ec3b92a100198d17fcfe6",
     "image_tag": "5880336de558",
     "kern_version": "3.22.0",
-    "manifest_sha256": "6e1cd8123920e9e3f3e22ce2db58efe62509e3a8292e6048cbf69c9874479a29",
+    "manifest_sha256": "ad054555e4a4fa48cafc5dc4c9e9a9e53f028c30a642e04986354d788c1322ca",
     "pb1": "gruen",
-    "tagesjournal_sha256": "34e630efc71bc4f6e1afcb0ffa588f95255514a583e6342da3b962a5a6ac9a37"
+    "tagesjournal_sha256": "57119d2e0bc562cb1cc0e2a01991f5c4459607f49e4195eac81cc8cd9f48ebae"
   },
   "schema_version": 6,
-  "stand": "2026-11-30",
+  "stand": "2026-12-01",
   "uebernahmen": [
     {
       "eingang_sha256": "3f69e55d46ef3d37c947230f10b9a1e301e52b481f29ded5e8fd129f139d6795",
