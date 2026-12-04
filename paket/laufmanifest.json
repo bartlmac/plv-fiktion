@@ -1,15 +1,15 @@
 {
   "ausgaben": {
     "bestand.parquet": "2fe105ff4e9c5347d3b8d2a86b5096256faa6a415d9c7eab56f96e921df63b2d",
-    "bestand_gesamt.parquet": "916a6b17688bef1a6f01241157a6db75b5667c8449dc060883533079e69e5577",
+    "bestand_gesamt.parquet": "a521d257db0f471d0d8cc56b3681c363c476d0e8c4a2afa81c25de8055561077",
     "historie.parquet": "f282b70cf100e80f0a8206a88e88682586c1f5d65f6c59f1facb35a1857422a1",
-    "ledger.parquet": "b4d7e2c9ab71a9b8b458586092cb001577c3cd21763f15659570c562cd9bf388",
+    "ledger.parquet": "8b84a22acd70d3f51774ce8f92b36542c0510be17905977d6d511ee4c00a072c",
     "merkmale.parquet": "33a231dfc749b93bbe549562ac677f0ae3f45b561b2d169080c6027dbea8d363",
     "reduktionen.parquet": "4efd6b8f06131b986431e8f7c864a2b3c6f42eac570e7fd09d5beb2fdf48f21a",
     "scheiben.parquet": "d22494bff6f62b20e4741efe0fe8c9d39fe24e1e4632fb8ac77fd6e1aeeaeac9",
     "schichten.parquet": "ce598a9eb9bf4fd72cd8c29fb3271f25d553aac4a05defa5deebd47e0831217d",
     "verankerung.parquet": "7dbcec7e3644e6fcdba864772a263c8989e45fb28c020db9c6aa2b2418da9b03",
-    "zugaenge.parquet": "6bd7394b8eeb99c8cd0c5a956dedf3471c186c6d23ced2ab4baa8b26dc5cd06d"
+    "zugaenge.parquet": "01d7d81f5f67dd156052643e028f998f2f373f190eed36bd723f595add458c9b"
   },
   "config": {
     "datei": "bestand.toml",
@@ -22,7 +22,7 @@
     }
   },
   "erzeuger": "bestand_fortschreibung",
-  "horizont": "2026-12-03",
+  "horizont": "2026-12-04",
   "kern_version": "3.22.0",
   "neuzugang_ab": null,
   "schema_version": 1
