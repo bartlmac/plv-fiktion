@@ -3276,13 +3276,13 @@
   "anker": {
     "art": "auslieferung",
     "datei": "/anker/anker.jsonl",
-    "sha256": "18b2c8b1054e609059085bb830c3b5327d5aeb3801c5d7190694794fd2237a61",
-    "stand": "2026-12-14",
+    "sha256": "be8b0df5f70bd3bc41317f92e92e42c6c40da97f0927dadf467a51ae880512c1",
+    "stand": "2026-12-15",
     "zeichnung": {
       "rolle": "betrieb/tageslauf",
       "schluessel_sha256": "4ca4acd1f467a64b1902f6801fea67d98597f6312e9a92a501e0ea140bc46c0e",
       "schluesselklasse": "betrieb",
-      "signatur": "239c5dd08eb7015101be5814f29ca80e070d76e34f42990fbb2db46d3b5e9975",
+      "signatur": "6031ccc42884ef32215c63aa09a84b81594eaa762930d46166df1bbdb806f72d",
       "verfahren": "hmac-sha256-v2"
     }
   },
@@ -3529,10 +3529,10 @@
     "bestandsbericht_2026-11-01_teilbestand-baldrian-klv-tg2015-fall3.html": "ba4e67decc29542f76935a62b8e12fbc9b26fea6c18269b1619d358d1345ca40",
     "bestandsbericht_2026-12-01.html": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
     "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
-    "index.html": "19156538941be34ff67556f7f295acc3416d311d075b2cf2e13ea0d5d8099ee5",
+    "index.html": "b30f9e6f858d862257ac9470119364831acfb4bc1ae21b7deef951bc3118f433",
     "jahresbericht_2025.html": "4153d182b6f9b4432fb9f7a9a0b0783c9ad58541bc5c24f0a96484e04ac41e3b",
-    "laufmanifest.json": "492509c74713d276ecb015c53162ee4be6545003d77a41e12b0b910b2125c742",
-    "protokoll.jsonl": "7ca7b248db39156f34ac520cbad738979813e5f80b0ffd421364016ce0c2433a",
+    "laufmanifest.json": "8bc300e8c168c4e7b317d4409ed0d8ae8b82c86c9595861ffc8040a1f7125517",
+    "protokoll.jsonl": "0f47e3f70b5767e6b5f3cfbc89edf149af4f45a05201c248434925763c33622c",
     "tagesjournal.parquet": "176f753682b0b0889b5109b750fdc579bee6afa35e6a3d9f3cb68c668b277ce2"
   },
   "gefuehrt_seit": "1994-07-01",
@@ -4107,21 +4107,21 @@
           "zeilen": 2
         },
         "TOD": {
-          "anzahl": 11,
+          "anzahl": 12,
           "betraege": {
-            "BU_Jahresrente": 0.0,
+            "BU_Jahresrente": 11000.0,
             "Todesfallleistung": 537691.32
           },
           "betraege_je_herkunft": {
             "fortschreibung": {
-              "BU_Jahresrente": 0.0,
+              "BU_Jahresrente": 11000.0,
               "Todesfallleistung": 537691.32
             }
           },
           "je_herkunft": {
-            "fortschreibung": 11
+            "fortschreibung": 12
           },
-          "zeilen": 11
+          "zeilen": 12
         },
         "ZUG": {
           "anzahl": 139,
@@ -4147,12 +4147,12 @@
     "zeitraeume": {
       "aktueller_monat": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-14",
+        "bis": "2026-12-15",
         "von": "2026-12-01"
       },
       "aktuelles_jahr": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-14",
+        "bis": "2026-12-15",
         "von": "2026-01-01"
       },
       "letztes_jahr": {
@@ -4162,7 +4162,7 @@
       },
       "vorjahr_bis_heute": {
         "ausserhalb_betrieb": false,
-        "bis": "2025-12-14",
+        "bis": "2025-12-15",
         "von": "2025-01-01"
       }
     }
@@ -4183,12 +4183,12 @@
     "image_revision": "5880336de5587dcd325ec3b92a100198d17fcfe6",
     "image_tag": "5880336de558",
     "kern_version": "3.22.0",
-    "manifest_sha256": "492509c74713d276ecb015c53162ee4be6545003d77a41e12b0b910b2125c742",
+    "manifest_sha256": "8bc300e8c168c4e7b317d4409ed0d8ae8b82c86c9595861ffc8040a1f7125517",
     "pb1": "gruen",
     "tagesjournal_sha256": "176f753682b0b0889b5109b750fdc579bee6afa35e6a3d9f3cb68c668b277ce2"
   },
   "schema_version": 6,
-  "stand": "2026-12-14",
+  "stand": "2026-12-15",
   "uebernahmen": [
     {
       "eingang_sha256": "3f69e55d46ef3d37c947230f10b9a1e301e52b481f29ded5e8fd129f139d6795",
