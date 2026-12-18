@@ -62,29 +62,29 @@
     "entscheide/A-T1-a148410bbbd6b7ba7123540b8b29bd4ac9eea1baddb39ef833ffe5fd297d00ef.json": "e911a7fc9e958f17fdddb3ee68a8ffb6c7822feef57c3c97b1aae60d362dd76a",
     "fall.json": "cf64360cfa2fb4086b951cb6d8d892d101befd60e66730523e380e9b09355830"
   },
-  "begruendung": "Auslieferung des Stands vom 17.12.2026, gezeichnet von der Routine des Betriebsteils (Simulation)",
+  "begruendung": "Auslieferung des Stands vom 18.12.2026, gezeichnet von der Routine des Betriebsteils (Simulation)",
   "command": "gate_entscheid",
   "entscheid": "angenommen",
   "entscheider": "die Routine des Betriebsteils, als mensch/betrieb (Simulation)",
-  "entschieden_am": "2026-12-17T22:30:10.416688+00:00",
+  "entschieden_am": "2026-12-18T22:30:10.530929+00:00",
   "fall": "baldrian-klv-tg2015-fall3",
   "fall_scope": "bestand",
   "fallauftrag": "4a9691cb507798212c1a274160d53916f32f2cd01fe8b02953189f55379021b2",
   "freigabe": {
     "schluessel_sha256": "d40988ade3cdc38cca63a506cc5ebcd4a7bac5601f2ff8ad5f57b634e33c31fd",
-    "signatur": "b73edd54f919344740ee10d202ec2dc5f46b712b90216ec53b5fde11505f5259",
+    "signatur": "2a6389f89198414d3ef06ec53675365c861c33953ada4c2694c1218a71f9abd7",
     "verfahren": "hmac-sha256-v1"
   },
   "gate": "A-B1",
   "gate_version": "5.0.0",
   "pflichtbelege": {
     "anker": [
-      "ebf19f2303653383d9d234b32951417d0268442bd906df4a0316e1ddf1d45b16"
+      "dd732a3c5cd4fb848a6a7ea65e470d7f76715b0fb3046cf43079cd5fa1da4432"
     ]
   },
   "rolle": "mensch/betrieb",
   "schema_version": 10,
-  "snapshot_sha256": "0b29994589c9e1e851633995a9cdda733d3170562ac1c22d09c0dce3afa89841",
+  "snapshot_sha256": "c2f4b7fa452fa64d75303b3442d6792b6add3077c0485567e4035b0b0653ab6b",
   "system": {
     "branch": "unbekannt",
     "commit": "5880336de5587dcd325ec3b92a100198d17fcfe6",
@@ -95,6 +95,7 @@
     "035885de478429e00aedf37aa2ef880e7c7553cd672580512069d12fa32d89f9",
     "038532fe2e05156089b839ac56ec0a56fc3be4af59b02c1e06bcbd732cefc454",
     "082a478898669a0518d98a06c37fea113c470d3778d9963065f031728802c0c5",
+    "0b29994589c9e1e851633995a9cdda733d3170562ac1c22d09c0dce3afa89841",
     "0b576400215791fb11b6534a888fee7b365985094396ac8055196d80ab180a8b",
     "0d70ee32cdd0dacdd0bc113f656bdc1bb8db2363519e3b2c1f29c4597a6a72a2",
     "170b6462ca49683babe2313264ebc3ec51a837e186dac0c87e7be90a7a8eb024",
