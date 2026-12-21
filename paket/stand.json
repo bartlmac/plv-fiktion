@@ -3276,13 +3276,13 @@
   "anker": {
     "art": "auslieferung",
     "datei": "/anker/anker.jsonl",
-    "sha256": "2d5ccc73de3202cb3c1830dfaa98a790ce18d30f7217408d3d6a574e403c9843",
-    "stand": "2026-12-20",
+    "sha256": "539e19464c97d04e7ac00f43c1f8a3473d53c32db10b5b24e8a163ec8e55d67f",
+    "stand": "2026-12-21",
     "zeichnung": {
       "rolle": "betrieb/tageslauf",
       "schluessel_sha256": "4ca4acd1f467a64b1902f6801fea67d98597f6312e9a92a501e0ea140bc46c0e",
       "schluesselklasse": "betrieb",
-      "signatur": "f2feccc282255e1eb8a966733304500c9985c64be2a5ee6c3978590bd5cba73f",
+      "signatur": "aa32a21cc7a42f0e5e3c302478eb9ea8462e80cad799c71f2ec3c223671befe7",
       "verfahren": "hmac-sha256-v2"
     }
   },
@@ -3529,10 +3529,10 @@
     "bestandsbericht_2026-11-01_teilbestand-baldrian-klv-tg2015-fall3.html": "ba4e67decc29542f76935a62b8e12fbc9b26fea6c18269b1619d358d1345ca40",
     "bestandsbericht_2026-12-01.html": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
     "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
-    "index.html": "36016ecc86e6b10953cf349a5f8a6c2c0e3748de0ca7f672edf1a48fe2a08dd4",
+    "index.html": "30f3266a224d0437d77fb78b5f85c3177f64310d5b579662bcee72976c041c39",
     "jahresbericht_2025.html": "4153d182b6f9b4432fb9f7a9a0b0783c9ad58541bc5c24f0a96484e04ac41e3b",
-    "laufmanifest.json": "e60b454a4d2ea9a58fd63d51b6b795a8cc7fbf7c0dc6a17f3161d7d374912238",
-    "protokoll.jsonl": "e17b823f89a6052cd2fd370bb83eb13cc634980c7193fc6eb28049eca4285e44",
+    "laufmanifest.json": "8860c2cb494f89cd3ff2aa4f4f9546c4d2137cfc62f8a0573a5719d07d0847af",
+    "protokoll.jsonl": "3b6010ee11baaaa4c1223ec5726f5d83cb83decbb34aa11aa8f7824cb86de5f0",
     "tagesjournal.parquet": "ce12cd4462d4565838c4933da4211ad6e05087f7cbaf0c193e03fbb54cd3ba01"
   },
   "gefuehrt_seit": "1994-07-01",
@@ -4147,12 +4147,12 @@
     "zeitraeume": {
       "aktueller_monat": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-20",
+        "bis": "2026-12-21",
         "von": "2026-12-01"
       },
       "aktuelles_jahr": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-20",
+        "bis": "2026-12-21",
         "von": "2026-01-01"
       },
       "letztes_jahr": {
@@ -4162,7 +4162,7 @@
       },
       "vorjahr_bis_heute": {
         "ausserhalb_betrieb": false,
-        "bis": "2025-12-20",
+        "bis": "2025-12-21",
         "von": "2025-01-01"
       }
     }
@@ -4171,11 +4171,10 @@
   "neugeschaeft": {
     "seit_betriebsbeginn": 3367,
     "woche": {
-      "2026-12-14": 1,
       "2026-12-17": 2,
       "2026-12-18": 1
     },
-    "woche_summe": 4
+    "woche_summe": 3
   },
   "provenienz": {
     "config_sha256": "13b001b2bc6b982f4367fba14c7941734336de0cac6b6030c09ae2f95ea8d158",
@@ -4183,12 +4182,12 @@
     "image_revision": "5880336de5587dcd325ec3b92a100198d17fcfe6",
     "image_tag": "5880336de558",
     "kern_version": "3.22.0",
-    "manifest_sha256": "e60b454a4d2ea9a58fd63d51b6b795a8cc7fbf7c0dc6a17f3161d7d374912238",
+    "manifest_sha256": "8860c2cb494f89cd3ff2aa4f4f9546c4d2137cfc62f8a0573a5719d07d0847af",
     "pb1": "gruen",
     "tagesjournal_sha256": "ce12cd4462d4565838c4933da4211ad6e05087f7cbaf0c193e03fbb54cd3ba01"
   },
   "schema_version": 6,
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "uebernahmen": [
     {
       "eingang_sha256": "3f69e55d46ef3d37c947230f10b9a1e301e52b481f29ded5e8fd129f139d6795",
