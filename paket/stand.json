@@ -3276,13 +3276,13 @@
   "anker": {
     "art": "auslieferung",
     "datei": "/anker/anker.jsonl",
-    "sha256": "539e19464c97d04e7ac00f43c1f8a3473d53c32db10b5b24e8a163ec8e55d67f",
-    "stand": "2026-12-21",
+    "sha256": "ce23bfe254d01afbf2c19d20576bdcf29e84f00cfbd5abc077f0f8333839c41b",
+    "stand": "2026-12-22",
     "zeichnung": {
       "rolle": "betrieb/tageslauf",
       "schluessel_sha256": "4ca4acd1f467a64b1902f6801fea67d98597f6312e9a92a501e0ea140bc46c0e",
       "schluesselklasse": "betrieb",
-      "signatur": "aa32a21cc7a42f0e5e3c302478eb9ea8462e80cad799c71f2ec3c223671befe7",
+      "signatur": "7cb42d285bb1322eaf6f2ab0c5c83a64e577a788361ecc4e8f20abe836950eb6",
       "verfahren": "hmac-sha256-v2"
     }
   },
@@ -3292,11 +3292,11 @@
       "bu": 658,
       "klv": 1888
     },
-    "policiert_beginn_folgt": 10,
+    "policiert_beginn_folgt": 11,
     "uebernommen_in_force": 804
   },
   "buchungen": {
-    "gesamt": 24100,
+    "gesamt": 24102,
     "je_ereignis": {
       "ABL": 721,
       "ERH": 6993,
@@ -3307,9 +3307,27 @@
       "STO": 776,
       "TKU": 132,
       "TOD": 148,
-      "ZUG": 4201
+      "ZUG": 4202
     },
     "letzte": [
+      {
+        "betrag": 35000.0,
+        "betrag_art": "VS",
+        "buchungsdatum": "2026-12-22",
+        "ereignis": "ZUG",
+        "herkunft": "neugeschaeft",
+        "police_id": 105135601,
+        "wirkungstag": "2027-01-01"
+      },
+      {
+        "betrag": 1303.278769846552,
+        "betrag_art": "BJB",
+        "buchungsdatum": "2026-12-22",
+        "ereignis": "ZUG",
+        "herkunft": "neugeschaeft",
+        "police_id": 105135601,
+        "wirkungstag": "2027-01-01"
+      },
       {
         "betrag": 128000.0,
         "betrag_art": "VS",
@@ -3471,24 +3489,6 @@
         "herkunft": "neugeschaeft",
         "police_id": 105133701,
         "wirkungstag": "2027-01-01"
-      },
-      {
-        "betrag": 186000.0,
-        "betrag_art": "VS",
-        "buchungsdatum": "2026-12-02",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105133601,
-        "wirkungstag": "2027-01-01"
-      },
-      {
-        "betrag": 7754.753996672472,
-        "betrag_art": "BJB",
-        "buchungsdatum": "2026-12-02",
-        "ereignis": "ZUG",
-        "herkunft": "neugeschaeft",
-        "police_id": 105133601,
-        "wirkungstag": "2027-01-01"
       }
     ]
   },
@@ -3529,11 +3529,11 @@
     "bestandsbericht_2026-11-01_teilbestand-baldrian-klv-tg2015-fall3.html": "ba4e67decc29542f76935a62b8e12fbc9b26fea6c18269b1619d358d1345ca40",
     "bestandsbericht_2026-12-01.html": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
     "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
-    "index.html": "30f3266a224d0437d77fb78b5f85c3177f64310d5b579662bcee72976c041c39",
+    "index.html": "6bb7ec0cf3fca2f45283af9f041fd22eaf94747ddba0bcb22bf62587f4089d61",
     "jahresbericht_2025.html": "4153d182b6f9b4432fb9f7a9a0b0783c9ad58541bc5c24f0a96484e04ac41e3b",
-    "laufmanifest.json": "8860c2cb494f89cd3ff2aa4f4f9546c4d2137cfc62f8a0573a5719d07d0847af",
-    "protokoll.jsonl": "3b6010ee11baaaa4c1223ec5726f5d83cb83decbb34aa11aa8f7824cb86de5f0",
-    "tagesjournal.parquet": "ce12cd4462d4565838c4933da4211ad6e05087f7cbaf0c193e03fbb54cd3ba01"
+    "laufmanifest.json": "ac27f87ed61f81ed840a32ff83532e620313ad77589e66140883ed9b5aba0f27",
+    "protokoll.jsonl": "f096ac5ba9ba15085c4aac94338dae0bcd301c630d1a7160786ba745bb55a585",
+    "tagesjournal.parquet": "e9fcc4c471aa61f26ce18c120825d667b0cf4527437a8c58e11f3535e1b9b632"
   },
   "gefuehrt_seit": "1994-07-01",
   "geschaeftsentwicklung": {
@@ -3654,23 +3654,23 @@
           "zeilen": 2
         },
         "ZUG": {
-          "anzahl": 10,
+          "anzahl": 11,
           "betraege": {
-            "BJB": 46990.09,
+            "BJB": 48293.37,
             "BU_Jahresrente": 35900.0,
-            "VS": 786000.0
+            "VS": 821000.0
           },
           "betraege_je_herkunft": {
             "neugeschaeft": {
-              "BJB": 46990.09,
+              "BJB": 48293.37,
               "BU_Jahresrente": 35900.0,
-              "VS": 786000.0
+              "VS": 821000.0
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 10
+            "neugeschaeft": 11
           },
-          "zeilen": 20
+          "zeilen": 22
         }
       },
       "aktuelles_jahr": {
@@ -3822,27 +3822,27 @@
           "zeilen": 14
         },
         "ZUG": {
-          "anzahl": 976,
+          "anzahl": 977,
           "betraege": {
-            "BJB": 608352.09,
+            "BJB": 609655.37,
             "BU_Jahresrente": 321400.0,
-            "VS": 73067209.23
+            "VS": 73102209.23
           },
           "betraege_je_herkunft": {
             "neugeschaeft": {
-              "BJB": 608352.09,
+              "BJB": 609655.37,
               "BU_Jahresrente": 321400.0,
-              "VS": 9872000.0
+              "VS": 9907000.0
             },
             "uebernahme": {
               "VS": 63195209.23
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 142,
+            "neugeschaeft": 143,
             "uebernahme": 834
           },
-          "zeilen": 1118
+          "zeilen": 1120
         }
       },
       "letztes_jahr": {
@@ -4124,35 +4124,35 @@
           "zeilen": 12
         },
         "ZUG": {
-          "anzahl": 142,
+          "anzahl": 144,
           "betraege": {
-            "BJB": 648418.81,
-            "BU_Jahresrente": 313600.0,
-            "VS": 10075000.0
+            "BJB": 652033.73,
+            "BU_Jahresrente": 321600.0,
+            "VS": 10113000.0
           },
           "betraege_je_herkunft": {
             "neugeschaeft": {
-              "BJB": 648418.81,
-              "BU_Jahresrente": 313600.0,
-              "VS": 10075000.0
+              "BJB": 652033.73,
+              "BU_Jahresrente": 321600.0,
+              "VS": 10113000.0
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 142
+            "neugeschaeft": 144
           },
-          "zeilen": 284
+          "zeilen": 288
         }
       }
     },
     "zeitraeume": {
       "aktueller_monat": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-21",
+        "bis": "2026-12-22",
         "von": "2026-12-01"
       },
       "aktuelles_jahr": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-21",
+        "bis": "2026-12-22",
         "von": "2026-01-01"
       },
       "letztes_jahr": {
@@ -4162,19 +4162,20 @@
       },
       "vorjahr_bis_heute": {
         "ausserhalb_betrieb": false,
-        "bis": "2025-12-21",
+        "bis": "2025-12-22",
         "von": "2025-01-01"
       }
     }
   },
   "luecken": [],
   "neugeschaeft": {
-    "seit_betriebsbeginn": 3367,
+    "seit_betriebsbeginn": 3368,
     "woche": {
       "2026-12-17": 2,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-22": 1
     },
-    "woche_summe": 3
+    "woche_summe": 4
   },
   "provenienz": {
     "config_sha256": "13b001b2bc6b982f4367fba14c7941734336de0cac6b6030c09ae2f95ea8d158",
@@ -4182,12 +4183,12 @@
     "image_revision": "5880336de5587dcd325ec3b92a100198d17fcfe6",
     "image_tag": "5880336de558",
     "kern_version": "3.22.0",
-    "manifest_sha256": "8860c2cb494f89cd3ff2aa4f4f9546c4d2137cfc62f8a0573a5719d07d0847af",
+    "manifest_sha256": "ac27f87ed61f81ed840a32ff83532e620313ad77589e66140883ed9b5aba0f27",
     "pb1": "gruen",
-    "tagesjournal_sha256": "ce12cd4462d4565838c4933da4211ad6e05087f7cbaf0c193e03fbb54cd3ba01"
+    "tagesjournal_sha256": "e9fcc4c471aa61f26ce18c120825d667b0cf4527437a8c58e11f3535e1b9b632"
   },
   "schema_version": 6,
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "uebernahmen": [
     {
       "eingang_sha256": "3f69e55d46ef3d37c947230f10b9a1e301e52b481f29ded5e8fd129f139d6795",
