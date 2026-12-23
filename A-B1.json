@@ -62,29 +62,29 @@
     "entscheide/A-T1-a148410bbbd6b7ba7123540b8b29bd4ac9eea1baddb39ef833ffe5fd297d00ef.json": "e911a7fc9e958f17fdddb3ee68a8ffb6c7822feef57c3c97b1aae60d362dd76a",
     "fall.json": "cf64360cfa2fb4086b951cb6d8d892d101befd60e66730523e380e9b09355830"
   },
-  "begruendung": "Auslieferung des Stands vom 22.12.2026, gezeichnet von der Routine des Betriebsteils (Simulation)",
+  "begruendung": "Auslieferung des Stands vom 23.12.2026, gezeichnet von der Routine des Betriebsteils (Simulation)",
   "command": "gate_entscheid",
   "entscheid": "angenommen",
   "entscheider": "die Routine des Betriebsteils, als mensch/betrieb (Simulation)",
-  "entschieden_am": "2026-12-22T22:30:11.428432+00:00",
+  "entschieden_am": "2026-12-23T22:30:11.888647+00:00",
   "fall": "baldrian-klv-tg2015-fall3",
   "fall_scope": "bestand",
   "fallauftrag": "4a9691cb507798212c1a274160d53916f32f2cd01fe8b02953189f55379021b2",
   "freigabe": {
     "schluessel_sha256": "d40988ade3cdc38cca63a506cc5ebcd4a7bac5601f2ff8ad5f57b634e33c31fd",
-    "signatur": "ba455ee2e0342a2a6320b336b6f78df37284b22a12980037e4477ee68350f1c4",
+    "signatur": "36db06f14be54dcfdc7a3fffa7a74546b8d1d12586f5dc32e2d26f27efd3fdd4",
     "verfahren": "hmac-sha256-v1"
   },
   "gate": "A-B1",
   "gate_version": "5.0.0",
   "pflichtbelege": {
     "anker": [
-      "ce23bfe254d01afbf2c19d20576bdcf29e84f00cfbd5abc077f0f8333839c41b"
+      "82138fe50eef70d4b5d0fa6bda662744f497e08b2aad14f3eb4460a6c5f0846a"
     ]
   },
   "rolle": "mensch/betrieb",
   "schema_version": 10,
-  "snapshot_sha256": "44004b3b57133e31f2aa0f7efe84ddcf71334d2687e86a0ab502bceae62283b9",
+  "snapshot_sha256": "d7194d8cc0932b54680f5e8b84c1d53f6b3ff358da5688dcfac9b121fbc07591",
   "system": {
     "branch": "unbekannt",
     "commit": "5880336de5587dcd325ec3b92a100198d17fcfe6",
@@ -113,6 +113,7 @@
     "3ea05af46481ecc25581f37439127eb070000c021bcffa6dbc6626c15c3c3620",
     "412f7907370dd35a1b6e6155c45ea14eedf68cf8d4d1f2ed189dfdf458c32530",
     "43d4bf9056ea85daa06e14b0c35dd9bd6872d50c427793783d6269f794d63675",
+    "44004b3b57133e31f2aa0f7efe84ddcf71334d2687e86a0ab502bceae62283b9",
     "445acb2a8fd2e1e9e75f91a9ef91ccf1fd52077534c560b8008bb24f4879e342",
     "475b071cf66f3d5aefb69585df01e0f8676a9bec3e414a3691e8b4797d7e4999",
     "4acd837449efc1ddfea2f078f51c928c0df6a966d189b94605f1868b55c60bfc",
