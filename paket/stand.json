@@ -3276,13 +3276,13 @@
   "anker": {
     "art": "auslieferung",
     "datei": "/anker/anker.jsonl",
-    "sha256": "385ae4a7725d8df064bfd7706ca6b773f4b104af8f8030cab131948209c6995a",
-    "stand": "2026-12-25",
+    "sha256": "22495df73ef783bf7f10b5c07f9f6bc37647457cf226155fcd03d4d986f88ed3",
+    "stand": "2026-12-26",
     "zeichnung": {
       "rolle": "betrieb/tageslauf",
       "schluessel_sha256": "4ca4acd1f467a64b1902f6801fea67d98597f6312e9a92a501e0ea140bc46c0e",
       "schluesselklasse": "betrieb",
-      "signatur": "163c0f3c92c28c4ff288291086fcf7a2c691ed23e309d7d7d780d5e27967b6f1",
+      "signatur": "b890838d0acaac66a8ad3c1426037680f1c21662a991c5a7b5ec274ff8888e6a",
       "verfahren": "hmac-sha256-v2"
     }
   },
@@ -3529,10 +3529,10 @@
     "bestandsbericht_2026-11-01_teilbestand-baldrian-klv-tg2015-fall3.html": "ba4e67decc29542f76935a62b8e12fbc9b26fea6c18269b1619d358d1345ca40",
     "bestandsbericht_2026-12-01.html": "5b2adb6accb61327c46ccce219b23aa8084840100397d3c60cebf1d48cf73879",
     "bestandsbericht_2026-12-01_teilbestand-baldrian-klv-tg2015-fall3.html": "d497ac1e911b8b925f3b352e928f178b28dee05ddb502b78efc0ac87192b834b",
-    "index.html": "807eeef293d88d3bfcabe9f6748378191f9d0e296ae9d6d23f44a4d04aca5cc7",
+    "index.html": "57206a7077a1dae6a156484a641385b81e49509315c56c73a8a9ecb5656a5b40",
     "jahresbericht_2025.html": "4153d182b6f9b4432fb9f7a9a0b0783c9ad58541bc5c24f0a96484e04ac41e3b",
-    "laufmanifest.json": "c2052b0fc659319c475fe969fac51919c6658f52d9b00850963f1336a2e7959d",
-    "protokoll.jsonl": "76bf33e7b1e9306a50952ed2329136c23ea13b697c571aa96826b64afb9109b8",
+    "laufmanifest.json": "49b718d5df0b61e9bd60c921751273c1a8dbdd6848e9840a958bede950bc0062",
+    "protokoll.jsonl": "81905b4c91ff182160df41a7bd095a77fc925d80b36e9a7f26d2bf0d40ac5aa5",
     "tagesjournal.parquet": "d46f2223f9c5ac1c4568aa1e072d1cf6f18c14eca4b8d02cc9ea09dab8bb08f4"
   },
   "gefuehrt_seit": "1994-07-01",
@@ -4124,35 +4124,35 @@
           "zeilen": 12
         },
         "ZUG": {
-          "anzahl": 145,
+          "anzahl": 146,
           "betraege": {
-            "BJB": 659045.74,
+            "BJB": 662398.91,
             "BU_Jahresrente": 321600.0,
-            "VS": 10199000.0
+            "VS": 10247000.0
           },
           "betraege_je_herkunft": {
             "neugeschaeft": {
-              "BJB": 659045.74,
+              "BJB": 662398.91,
               "BU_Jahresrente": 321600.0,
-              "VS": 10199000.0
+              "VS": 10247000.0
             }
           },
           "je_herkunft": {
-            "neugeschaeft": 145
+            "neugeschaeft": 146
           },
-          "zeilen": 290
+          "zeilen": 292
         }
       }
     },
     "zeitraeume": {
       "aktueller_monat": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-25",
+        "bis": "2026-12-26",
         "von": "2026-12-01"
       },
       "aktuelles_jahr": {
         "ausserhalb_betrieb": false,
-        "bis": "2026-12-25",
+        "bis": "2026-12-26",
         "von": "2026-01-01"
       },
       "letztes_jahr": {
@@ -4162,7 +4162,7 @@
       },
       "vorjahr_bis_heute": {
         "ausserhalb_betrieb": false,
-        "bis": "2025-12-25",
+        "bis": "2025-12-26",
         "von": "2025-01-01"
       }
     }
@@ -4182,12 +4182,12 @@
     "image_revision": "5880336de5587dcd325ec3b92a100198d17fcfe6",
     "image_tag": "5880336de558",
     "kern_version": "3.22.0",
-    "manifest_sha256": "c2052b0fc659319c475fe969fac51919c6658f52d9b00850963f1336a2e7959d",
+    "manifest_sha256": "49b718d5df0b61e9bd60c921751273c1a8dbdd6848e9840a958bede950bc0062",
     "pb1": "gruen",
     "tagesjournal_sha256": "d46f2223f9c5ac1c4568aa1e072d1cf6f18c14eca4b8d02cc9ea09dab8bb08f4"
   },
   "schema_version": 6,
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "uebernahmen": [
     {
       "eingang_sha256": "3f69e55d46ef3d37c947230f10b9a1e301e52b481f29ded5e8fd129f139d6795",
